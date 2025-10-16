@@ -1,0 +1,115 @@
+/* Mengatur font default aplikasi */
+:root {
+    --custom-blue: #0f6eac; /* Deklarasi warna kustom */
+    --font-family: "Open Sans", sans-serif; /* Menggunakan font Open Sans */
+}
+
+body {
+    font-family: var(
+        --font-family
+    ); /* Menggunakan font Open Sans di seluruh aplikasi */
+}
+
+#sidebar {
+    font-family: var(--font-family); /* Menggunakan font Open Sans di sidebar */
+}
+
+.bg-customBlue {
+    background-color: var(--custom-blue); /* Menggunakan warna kustom */
+}
+
+.text-customBlue {
+    color: var(--custom-blue); /* Menggunakan warna kustom untuk teks */
+}
+.icon-home {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-home path {
+    stroke: currentColor;
+    fill: none;
+    transition: stroke 0.3s ease;
+}
+
+.icon-home:hover {
+    color: white;
+}
+.icon-dokumen {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-dokumen path {
+    fill: currentColor;
+    transition: stroke 0.3s ease;
+}
+
+.icon-dokumen:hover {
+    color: white;
+}
+.icon-kegiatan {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-kegiatan path {
+    fill: currentColor;
+    transition: stroke 0.3s ease;
+}
+
+.icon-kegiatan:hover {
+    color: white;
+}
+.icon-kategori {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-kategori path {
+    fill: currentColor;
+    transition: stroke 0.3s ease;
+}
+
+.icon-kategori:hover {
+    color: white;
+}
+.icon-manuser {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-manuser path {
+    fill: currentColor;
+    transition: stroke 0.3s ease;
+}
+
+.icon-manuser:hover {
+    color: white;
+}
+
+.icon-arsip {
+    color: #222222;
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+}
+
+.icon-arsip path {
+   fill: currentColor;
+    transition: stroke 0.3s ease;
+}
+
+.icon-arsip:hover {
+    color: white;
+}
